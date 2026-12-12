@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "command -v cargo-sweep >/dev/null && cargo sweep --time 7 \"${CLAUDE_PROJECT_DIR:-.}/src-tauri\" >/dev/null 2>&1 || true"
+          }
+        ]
+      }
+    ]
+  }
+}
